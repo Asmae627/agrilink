@@ -1,0 +1,6 @@
+{
+  "name": "AgriLink",
+  "description": "Place de marché B2B reliant directement les petits agriculteurs marocains aux acheteurs professionnels via SmartPool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
